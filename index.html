@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="copyright" content="Palm brease">
+	<meta name=“description” content=“Descripción de página”>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Inicio - Palm Breaze</title>
+	<link rel="stylesheet" type="text/css" href="css/index.css">
+
+	<link rel="shortcut icon" href="img/Palmbrease.png">
+	
+	<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+	<script  type="text/javascript">
+	$(document).ready(function(){
+		$(window).scroll(function(){
+			if ($(this).scrollTop() > 0){
+				$(".encabezado").css({"opacity" : "0"})
+			}
+			else {
+				$(".encabezado").css({"opacity" : "1"})
+			}
+		})
+
+	})
+	</script>
+</head>
+
+
+<body>
+
+	<img src="img/PalmSombra.png" class="encabezado"><br>
+	<div class="menu">
+		<ul class="nav">
+			<li><a href="eventos.html">Eventos</a></li>
+			<li><a href="servicios.html">Servicios</a>
+				<ul>
+					<li class="submenu"><a href="servicio1.html">Rentals</a></li>
+					<li><a href="servicio2.html"> Property Management </a></li>
+					<li><a href="servicio3.html"> Cleaning Service </a></li>
+				</ul></li>
+			<li><a href="contacto.html">Contacto</a></li>
+			<li><a href="quienessomos.html">Quienes somos</a></li>
+		</ul>
+	</div>
+	<hr>
+	<div class="cuerpo">
+		<div class="texto">En Palm Breze nos dedicamos a proporcionarte experiencias únicas de estadia y servicios de calidad que harán de tú viaje uno inolvidable.
+		</div>
+		
+		<div class="slider">
+			<ul>
+				<li>
+					<img src="img/index1.jpg" alt="">
+				</li>
+				<li>
+					<img src="img/index2.jpg" alt="">
+				</li>
+				<li>
+					<img src="img/index3.jpg" alt="">
+				</li>
+				<li>
+					<img src="img/index1.jpg" alt="">
+				</li>
+				<li>
+					<img src="img/index2.jpg" alt="">
+				</li>
+				<li>
+					<img src="img/index3.jpg" alt="">
+				</li>
+				
+			</ul>
+		</div>
+		<div class="texto">Consulta nuestros servicios y promociones en rentals, property management y cleanning service.
+		</div>
+	</div>
+	<hr>
+	<footer>
+		
+		<div class="pie">
+			<div class="pie1"><h3>Palm Breaze</h3>
+			<img src="img/Palmbrease.png"></div>
+			<div class="pie2"><h3>Enlaces que podrian interesarte</h3>
+				<a href="contacto.html">Contacto</a><br>
+				<a href="quienessomos.html">Quiénes somos</a><br>
+				<a href="servicios.html">Servicios</a>
+			</div>
+			<div class="pie3">
+			<h3>Nuestras redes sociales</h3>
+				<div class="redimg"><a href="https://www.instagram.com/palm_breaze/?hl=es-la" target="_blank"><img src="img/instagram.png"></a></div>
+				<div class="redimg"><a href="https://www.facebook.com/Palm-Breaze-104547915227094" target="_blank"><img src="img/facebook.png"></a></div></div>
+		</div>
+	</footer>
+</body>
+</html>

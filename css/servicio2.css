@@ -1,0 +1,251 @@
+@font-face {
+	src:url('garamond.ttf');
+	font-family: 'garamond';
+}
+html{
+	font-size: 16px;
+}
+
+
+body{
+	width: 100%;	
+	text-align: center;
+	/*background:repeating-linear-gradient(rgb(14, 99, 156), rgb(7, 46, 71));
+*/
+	background: repeating-linear-gradient(rgb(234, 242, 248), rgb(212, 230, 241));
+	font-family: "garamond";
+}
+
+header{
+	display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.encabezadoMain{
+	width: 100%;
+	background-color: white;
+	height: 100px;
+
+}
+.encabezado{
+	width: 10%;
+	height: 10%;
+	align-items: initial;
+}
+h1{
+	display: inline;
+	color: rgb(14, 99, 156);
+	vertical-align: middle;
+}
+.menu{
+	list-style: none;
+	padding: 0 0 10px 0;
+	background: #0B4268;
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	position: sticky;
+	top: 0px;
+	border-radius: 5px;
+}
+*{
+	padding: 0px;
+	margin: 0px;
+}
+.menu ul{
+	list-style: none;
+}
+.nav > li {
+	width: 20%;
+	background: #0B4268;
+}
+.nav li a{
+	width: 100%;
+	background: #0B4268;
+	color: #fff;
+	display: inline-block;
+	text-align: center;
+	font-size: 1.5rem;
+	margin-right: 20px;
+	text-decoration: none;
+	
+}
+.submenu>li{
+	width: 100%
+	background: #0B4268;
+}
+.nav li a:hover{
+	background: lightcoral;
+}
+.nav > li {
+	float: left;
+	
+}
+.nav li ul {
+	display: none;
+	position: absolute;
+	min-width: 10%;
+}
+.nav li:hover > ul{
+	display: block;
+}
+.menu a {
+	padding: 20px 0 20px 0;
+	font-weight: bold;
+}
+
+.parallax{
+	clear: both;
+	width: 100%;
+	height: 18vw;
+	background:url(../img/parallaxe4.jpg) fixed no-repeat;
+	background-size: cover;
+	background-position: center bottom;
+	display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+.parallax p{
+	margin-top: 12%;
+	font-size: 4rem;
+	color: white;
+	font-weight: bold;
+	background: rgb(119, 17, 17);
+
+}
+
+
+.cuerpo{
+	margin-top: 2vw;
+	width: 90%;
+	background: rosybrown;
+	/*background: rgb(152, 152, 178);*/
+	margin right: 4%;
+	margin-left: 4%;
+	padding: 10px 10px 10px 10px;
+	color: white;
+	border-radius: 5px;
+	margin-bottom: 20px;
+	font-size: 2rem;
+	
+}
+.cuerpo p{
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+h3{
+	font-weight: bold;
+}
+
+/*.cuerpo{
+	margin-top: 10px;
+	width: 92%;
+	background:;
+	margin right: 4%;
+	margin-left: 4%;
+	padding: 10px 0 10px 0;
+	display: flex;
+    justify-content: center;
+    align-content: center;
+}*/
+.staff{
+	width: 100%;
+	/*background-color: white;*/
+	margin: 0 auto;
+	display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 30px 0 10px 0;
+    margin-bottom: 20px;
+}
+.staff a{
+	text-decoration: none;
+	color: #fff;
+}
+.contactanos:hover{
+	background: gray;
+}
+.contactanos{
+	width: 20%;
+	background: rgb(152, 152, 178);
+	color: #fff;
+	/*height: 400px;*/
+	margin-right: auto;
+	margin-left: auto;
+	border-radius: 10px;
+	padding: 20px;
+}
+.contactanos img{
+	width: 30%;
+	margin: 7% 0 7% 0;
+}
+.opciones{
+	margin: 0 auto;
+	width: 70%;
+	margin-bottom: 50px;
+	margin-top: 30px;
+}
+.opciones img{
+	width: 18vw;
+}
+.opciones td{
+	text-align: center;
+	padding: 0 20px 0 20px;
+}
+.principal{
+	width: 60%;
+	margin-top: 30px;
+}
+.otro{
+	font-size: 1.5rem;
+}
+.pie{
+	width: 100%;
+	clear: both;
+	margin-top: 10px;
+	padding: 30px 10px 200px 10px;
+	background:  #0B4268;
+	color: white;
+	font-size: 1rem;
+
+}
+.redimg{
+	width: 20%;
+	display: inline;
+}
+.pie h3{
+	margin-bottom: 10px;
+	font-size: 1.4rem;
+}
+.pie1{
+	float: left;
+	margin-right: 20px;
+	margin-left: 10%;
+	background: ;
+	width: 10%;
+}
+.pie1 img{
+	width: 100%;
+}
+.pie2{
+	float: left;
+	margin-right: 20px;
+	width: 45%;
+}
+.pie2 a{
+	text-decoration: none;
+	color: #FFF;
+	font-size: 1.2rem;
+}
+.pie3{
+	float: left;
+	background: ;
+	width: 25%;
+}
+.redimg img{
+	width: 15%;
+	display: inline;
+}
+

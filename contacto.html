@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="copyright" content="Palm brease">
+	<meta name=“description” content=“Descripción de página”>
+	<meta name="veiwport" content="width=device-width, initial-scale=1.0">
+	<title>Contacto - Palm Breaze</title>
+	<link rel="stylesheet" type="text/css" href="css/contacto.css">
+	<link rel="shortcut icon" href="img/Palmbrease.png">
+</head>
+<body>
+	<div class="encabezadoMain">
+	<header><img src="img/Palmbrease.png" class="encabezado"><h1>Palm Breaze</h1></header>
+    </div>
+ 
+	<div class="menu">
+		<ul class="nav">
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="eventos.html">Eventos</a></li>
+			<li><a href="servicios.html">Servicios</a>
+				<ul>
+					<li class="submenu"><a href="servicio1.html">Rentals</a></li>
+					<li><a href="servicio2.html"> Property Management </a></li>
+					<li><a href="servicio3.html"> Cleaning Service </a></li>
+				</ul></li>
+			<li><a href="contacto.html">Contacto</a></li>
+			<li><a href="quienessomos.html">Quienes somos</a></li>
+		</ul>
+	</div>	<hr>
+	<div class="parallax">
+		
+		<p>Contáctanos</p>
+	</div><hr>
+    
+	<div class="staff">
+		<div class="ubicacion"><h3>Ubicación</h3> <img src="img/ubicacion.png"><br>Puerto Vallarta
+		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119478.57592416441!2d-105.29456468070329!3d20.640857577797213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842145635063c87f%3A0x79cfbf9985bf5274!2sPuerto%20Vallarta%2C%20Jal.!5e0!3m2!1ses!2smx!4v1623700973712!5m2!1ses!2smx" width="90%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+		</div>
+		<div class="telefono"><h3>Teléfono</h3><img src="img/telefono.png">
+			<br>+52 (322) 117 3569</div>
+		<div class="correo"><h3>Correo electrónico</h3><img src="img/correo.png">
+			<br>ppalmbreaze@gmail.com</div>
+	</div>
+	<div class="cuerpo">
+	<form method="post" action="enviar2.php">
+		<fieldset>
+			<legend>Envianos un mensaje</legend>
+			<table class="formulario">
+				<tr>
+					<td><label for="nombre">Nombre: </label></td>
+					<td><input type="text" name="nombre" id="nombre" required placeholder="Ingresa tu nombre"></td>
+				</tr>
+				<tr>
+					<td><label for="email">Correo: </label></td>
+					<td><input type="email" name="email" id="email" required placeholder="Ingresa tu e-mail"></td>
+				</tr>
+				<tr>
+					<td><label>Mensaje:</label></td>
+					<td><textarea placeholder="Ingresa tu mensaje" name="mensaje" id="mensaje" required></textarea></td>
+				</tr>
+				<tr>
+					<td><input type="reset" name="borrar" value="Borrar"></td>
+					<td><input type="submit"name="enviar" value="Enviar"></td>
+				</tr>
+			</table>
+		</fieldset>
+		
+	</form>
+
+		
+	</div>
+
+	<hr>
+	<footer>
+		
+		<div class="pie">
+			<div class="pie1"><h3>Palm Breaze</h3>
+			<img src="img/Palmbrease.png"></div>
+			<div class="pie2"><h3>Enlaces que podrian interesarte</h3>
+				<a href="contacto.html">Contacto</a><br>
+				<a href="quienessomos.html">Quiénes somos</a><br>
+				<a href="servicios.html">Servicios</a>
+			</div>
+			<div class="pie3">
+			<h3>Nuestras redes sociales</h3>
+				<div class="redimg"><a href="https://www.instagram.com/palm_breaze/?hl=es-la" target="_blank"><img src="img/instagram.png"></a></div>
+				<div class="redimg"><a href="https://www.facebook.com/Palm-Breaze-104547915227094" target="_blank"><img src="img/facebook.png"></a></div></div>
+		</div>
+	</footer>
+</body>
+</html>
